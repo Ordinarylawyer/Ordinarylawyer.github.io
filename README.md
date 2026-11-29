@@ -14,7 +14,6 @@ https://ordinarylawyer.github.io/ のソースです。トップページは、�
 | `sitemap.xml` | トップと各アプリのページ | ― |
 | `robots.txt` | クロールは止めず、サイトマップの場所だけを示す | ― |
 | `raspi5nas/` | 個人用ツール RasPi5NAS の説明とプライバシーポリシー（Google OAuth の同意画面に登録するページ） | 出さない（`noindex`） |
-| `privacy.html` | 旧プライバシーポリシー。同意画面の登録を `raspi5nas/privacy.html` に変えたら削除する | 出さない（`noindex`） |
 
 ## アプリを足すとき
 
