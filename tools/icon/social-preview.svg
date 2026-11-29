@@ -6,12 +6,13 @@
   <text x="552" y="290" font-family="Noto Sans CJK JP, sans-serif" font-weight="700" font-size="36" fill="#4B5563">計算・判定・書面作成をブラウザで</text>
   <defs><clipPath id="r" clipPathUnits="objectBoundingBox"><rect width="1" height="1" rx="0.22"/></clipPath></defs>
   <g clip-path="none">
-    <image href="../../icons/calc64.png" clip-path="url(#r)" x="552" y="340" width="96" height="96"/>
-    <image href="../../icons/sohikaku.png" clip-path="url(#r)" x="664" y="340" width="96" height="96"/>
-    <image href="../../icons/houjin-daihyosha.png" clip-path="url(#r)" x="776" y="340" width="96" height="96"/>
-    <image href="../../icons/saiken-haitou.png" clip-path="url(#r)" x="888" y="340" width="96" height="96"/>
-    <image href="../../icons/kenu-haitou.png" clip-path="url(#r)" x="1000" y="340" width="96" height="96"/>
-    <image href="../../icons/judge388.png" clip-path="url(#r)" x="1112" y="340" width="96" height="96"/>
+    <image href="../../icons/calc64.png" clip-path="url(#r)" x="552" y="346" width="84" height="84"/>
+    <image href="../../icons/sohikaku.png" clip-path="url(#r)" x="646" y="346" width="84" height="84"/>
+    <image href="../../icons/houjin-daihyosha.png" clip-path="url(#r)" x="740" y="346" width="84" height="84"/>
+    <image href="../../icons/shubun304.png" clip-path="url(#r)" x="834" y="346" width="84" height="84"/>
+    <image href="../../icons/saiken-haitou.png" clip-path="url(#r)" x="928" y="346" width="84" height="84"/>
+    <image href="../../icons/kenu-haitou.png" clip-path="url(#r)" x="1022" y="346" width="84" height="84"/>
+    <image href="../../icons/judge388.png" clip-path="url(#r)" x="1116" y="346" width="84" height="84"/>
   </g>
   <text x="552" y="500" font-family="Noto Sans CJK JP, sans-serif" font-size="32" fill="#1F2937">ordinarylawyer.github.io</text>
 </svg>
