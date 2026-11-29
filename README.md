@@ -7,7 +7,9 @@ https://ordinarylawyer.github.io/ のソースです。トップページは、�
 | パス | 内容 | 検索 |
 |---|---|---|
 | `index.html` | アプリの一覧（トップページ）。Search Console の所有確認用タグ（`google-site-verification`）があるので消さない | 出す |
-| `og-image.png` | トップページの OGP 画像（1280×640）。`tools/make_og_image.py` で作る | ― |
+| `favicon-32.png`・`icon-192.png`・`icon-512.png`・`apple-touch-icon.png` | サイトのアイコン（元は `tools/icon/icon.svg`） | ― |
+| `og-image.png` | トップページの OGP 画像（1280×640）。`tools/icon/social-preview.png` の複製 | ― |
+| `tools/icon/` | アイコンとソーシャルプレビューの元の SVG と、リポジトリの Social preview 用の PNG | ― |
 | `icons/` | 一覧に出す各アプリのアイコン（各リポジトリの `site/apple-touch-icon.png` の複製） | ― |
 | `sitemap.xml` | トップと各アプリのページ | ― |
 | `robots.txt` | クロールは止めず、サイトマップの場所だけを示す | ― |
@@ -18,7 +20,8 @@ https://ordinarylawyer.github.io/ のソースです。トップページは、�
 
 1. `icons/` にアイコン（180×180 程度）を置く。
 2. `index.html` に一覧の項目を足し、`sitemap.xml` に URL を足す。
-3. `tools/make_og_image.py` の `APPS` に足して、`uv run tools/make_og_image.py` で `og-image.png` を作り直す。
+3. `tools/icon/social-preview.svg` にアイコンを足し、PNG（1280×640）に書き出して `tools/icon/social-preview.png` と `og-image.png` を差し替える。SVG はブラウザで直接開いて書き出す（`<img>` に入れると中のアイコン画像が読み込まれない）。例：
+   `google-chrome --headless=new --window-size=1280,640 --screenshot=tools/icon/social-preview.png tools/icon/social-preview.svg`
 
 ## 注意
 
