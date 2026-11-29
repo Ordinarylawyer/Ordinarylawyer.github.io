@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>プライバシーポリシー — RasPi5NAS</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1c1a17; --muted:#6b6560; --rule:#e2ddd6; --link:#8a5a2b; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#171614; --fg:#eae6e0; --muted:#9a938c; --rule:#33302c; --link:#d3a273; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; line-height:1.85; font-size:16px; }
+  main { max-width:44rem; margin:0 auto; padding:4rem 1.5rem 6rem; }
+  h1 { font-size:1.6rem; letter-spacing:.02em; margin:0 0 .4rem; }
+  .lede { color:var(--muted); margin:0 0 3rem; }
+  h2 { font-size:1rem; letter-spacing:.08em; color:var(--muted); font-weight:600; margin:2.75rem 0 .75rem; padding-bottom:.5rem; border-bottom:1px solid var(--rule); }
+  p { margin:0 0 1rem; } ul { margin:0 0 1rem; padding-left:1.25rem; } li { margin-bottom:.4rem; }
+  a { color:var(--link); }
+  code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.875em; background:var(--rule); padding:.1em .35em; border-radius:3px; }
+  footer { margin-top:4rem; padding-top:1.25rem; border-top:1px solid var(--rule); color:var(--muted); font-size:.875rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>プライバシーポリシー</h1>
+  <p class="lede">RasPi5NAS（以下「本ツール」）における利用者情報の取り扱いについて定めます。</p>
+
+  <h2>1. 本ツールの位置づけ</h2>
+  <p>
+    本ツールは、作成者個人が自身の用途のために作成した非商用のプログラムです。
+    一般利用者に向けて配布・提供しているサービスではなく、利用者は作成者本人に限られます。
+  </p>
+
+  <h2>2. 取得する情報</h2>
+  <p>本ツールが Google アカウントから取得する情報は、次の2つに限られます。</p>
+  <ul>
+    <li>
+      <strong>メールの送信権限</strong>（<code>gmail.send</code>）— 通知メールを送信するために使用します。
+      このスコープでは受信メールの読み取り、既存メールの検索・削除はできません。
+    </li>
+    <li>
+      <strong>メールアドレス</strong>（<code>userinfo.email</code>）— 認可したアカウントを確認し、
+      送信元アドレスを確定するために使用します。
+    </li>
+  </ul>
+  <p>上記以外の情報（連絡先、カレンダー、ドライブ上のファイル、プロフィール画像等）は取得しません。</p>
+
+  <h2>3. 利用目的</h2>
+  <p>
+    取得した情報は、あらかじめ設定された宛先へ通知メールを送信する目的のみに使用します。
+    それ以外の目的には使用しません。
+  </p>
+
+  <h2>4. 第三者への提供</h2>
+  <p>
+    取得した情報を第三者に提供、販売、貸与することはありません。
+    広告配信、行動分析、機械学習モデルの学習などへの利用も行いません。
+  </p>
+
+  <h2>5. 情報の保存と管理</h2>
+  <p>
+    認可によって発行されたトークンは、作成者が管理するサーバー上に、
+    所有者以外が読み取れない権限で保存されます。
+    トークンはメール送信時に Google の認証エンドポイントに対してのみ使用されます。
+  </p>
+
+  <h2>6. Google ユーザーデータの限定的使用</h2>
+  <p>
+    本ツールによる Google API から受け取った情報の使用および他アプリへの転送は、
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API サービスのユーザーデータに関するポリシー</a>
+    （限定的な使用に関する要件を含む）に準拠します。
+  </p>
+
+  <h2>7. 認可の取り消し</h2>
+  <p>
+    本ツールに与えた権限は、Google アカウントの
+    <a href="https://myaccount.google.com/permissions">サードパーティ アプリとサービス</a>
+    からいつでも取り消すことができます。取り消し後、本ツールはメールを送信できなくなります。
+  </p>
+
+  <h2>8. 改定</h2>
+  <p>本ポリシーの内容を変更する場合は、このページを更新し、末尾の最終更新日を改めます。</p>
+
+  <footer>
+    最終更新: 2026年10月7日 ・ <a href="index.html">ホームへ</a>
+  </footer>
+</main>
+</body>
+</html>

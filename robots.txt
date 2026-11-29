@@ -1,0 +1,5 @@
+# クロールは止めない（/raspi5nas/ などはページ側の noindex で検索結果から外している）
+User-agent: *
+Allow: /
+
+Sitemap: https://ordinarylawyer.github.io/sitemap.xml

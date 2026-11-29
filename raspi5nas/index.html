@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>RasPi5NAS</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1c1a17; --muted:#6b6560; --rule:#e2ddd6; --link:#8a5a2b; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#171614; --fg:#eae6e0; --muted:#9a938c; --rule:#33302c; --link:#d3a273; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; line-height:1.85; font-size:16px; }
+  main { max-width:44rem; margin:0 auto; padding:4rem 1.5rem 6rem; }
+  h1 { font-size:1.6rem; letter-spacing:.02em; margin:0 0 .4rem; }
+  .lede { color:var(--muted); margin:0 0 3rem; }
+  h2 { font-size:1rem; letter-spacing:.08em; color:var(--muted); font-weight:600; margin:2.75rem 0 .75rem; padding-bottom:.5rem; border-bottom:1px solid var(--rule); }
+  p { margin:0 0 1rem; } ul { margin:0 0 1rem; padding-left:1.25rem; } li { margin-bottom:.4rem; }
+  a { color:var(--link); }
+  code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.875em; background:var(--rule); padding:.1em .35em; border-radius:3px; }
+  footer { margin-top:4rem; padding-top:1.25rem; border-top:1px solid var(--rule); color:var(--muted); font-size:.875rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>RasPi5NAS</h1>
+  <p class="lede">作成者本人のサーバーから通知メールを送信するための個人用ツールです。</p>
+
+  <h2>概要</h2>
+  <p>
+    作成者が管理するサーバー上の定期処理が、あらかじめ設定された宛先へ通知メールを送信します。
+    作成者個人が自分の用途のために使用しているもので、一般に配布・提供しているサービスではありません。
+  </p>
+
+  <h2>メール送信について</h2>
+  <p>
+    通知メールの送信には Gmail API を使用しています。
+    求める権限はメールを送る権限だけで、受信トレイの読み取り権限は求めません。
+    詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。
+  </p>
+
+  <footer>
+    最終更新: 2026年10月7日
+  </footer>
+</main>
+</body>
+</html>
