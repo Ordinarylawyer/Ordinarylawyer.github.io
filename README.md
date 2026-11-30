@@ -18,7 +18,7 @@ https://ordinarylawyer.github.io/ のソースです。トップページは、�
 ## アプリを足すとき
 
 1. `icons/` にアイコン（180×180 程度）を置く。
-2. `index.html` に一覧の項目を足し、`sitemap.xml` に URL を足す。
+2. `index.html` に一覧の項目を足し（リンクには `target="_blank" rel="noopener"` を付ける）、`sitemap.xml` に URL を足す。
 3. `tools/icon/social-preview.svg` にアイコンを足し、PNG（1280×640）に書き出して `tools/icon/social-preview.png` と `og-image.png` を差し替える。SVG はブラウザで直接開いて書き出す（`<img>` に入れると中のアイコン画像が読み込まれない）。例：
    `google-chrome --headless=new --window-size=1280,640 --screenshot=tools/icon/social-preview.png tools/icon/social-preview.svg`
 
