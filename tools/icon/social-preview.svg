@@ -6,15 +6,16 @@
   <text x="552" y="290" font-family="Noto Sans CJK JP, sans-serif" font-weight="700" font-size="36" fill="#4B5563">計算・判定・書面作成をブラウザで</text>
   <defs><clipPath id="r" clipPathUnits="objectBoundingBox"><rect width="1" height="1" rx="0.22"/></clipPath></defs>
   <g clip-path="none">
-    <image href="../../icons/calc64.png" clip-path="url(#r)" x="552" y="354" width="66" height="66"/>
-    <image href="../../icons/sohikaku.png" clip-path="url(#r)" x="624" y="354" width="66" height="66"/>
-    <image href="../../icons/houjin-daihyosha.png" clip-path="url(#r)" x="696" y="354" width="66" height="66"/>
-    <image href="../../icons/shubun304.png" clip-path="url(#r)" x="768" y="354" width="66" height="66"/>
-    <image href="../../icons/saiken-haitou.png" clip-path="url(#r)" x="840" y="354" width="66" height="66"/>
-    <image href="../../icons/kenu-haitou.png" clip-path="url(#r)" x="912" y="354" width="66" height="66"/>
-    <image href="../../icons/hasan-haitou.png" clip-path="url(#r)" x="984" y="354" width="66" height="66"/>
-    <image href="../../icons/judge388.png" clip-path="url(#r)" x="1056" y="354" width="66" height="66"/>
-    <image href="../../icons/hokendaii.png" clip-path="url(#r)" x="1128" y="354" width="66" height="66"/>
+    <image href="../../icons/calc64.png" clip-path="url(#r)" x="552" y="357" width="60" height="60"/>
+    <image href="../../icons/sohikaku.png" clip-path="url(#r)" x="616" y="357" width="60" height="60"/>
+    <image href="../../icons/houjin-daihyosha.png" clip-path="url(#r)" x="680" y="357" width="60" height="60"/>
+    <image href="../../icons/shubun304.png" clip-path="url(#r)" x="744" y="357" width="60" height="60"/>
+    <image href="../../icons/saiken-haitou.png" clip-path="url(#r)" x="808" y="357" width="60" height="60"/>
+    <image href="../../icons/kenu-haitou.png" clip-path="url(#r)" x="872" y="357" width="60" height="60"/>
+    <image href="../../icons/hasan-haitou.png" clip-path="url(#r)" x="936" y="357" width="60" height="60"/>
+    <image href="../../icons/judge388.png" clip-path="url(#r)" x="1000" y="357" width="60" height="60"/>
+    <image href="../../icons/souzokufig.png" clip-path="url(#r)" x="1064" y="357" width="60" height="60"/>
+    <image href="../../icons/hokendaii.png" clip-path="url(#r)" x="1128" y="357" width="60" height="60"/>
   </g>
   <text x="552" y="500" font-family="Noto Sans CJK JP, sans-serif" font-size="32" fill="#1F2937">ordinarylawyer.github.io</text>
 </svg>
