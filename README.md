@@ -13,6 +13,7 @@ https://ordinarylawyer.github.io/ のソースです。トップページは、�
 | `icons/` | 一覧に出す各アプリのアイコン（各リポジトリの `site/apple-touch-icon.png` の複製） | ― |
 | `sitemap.xml` | トップと各アプリのページ | ― |
 | `robots.txt` | クロールは止めず、サイトマップの場所だけを示す | ― |
+| `googlef5865d54ca2f7b5d.html` | Search Console の所有権確認用ファイル（トップのタグの予備）。中身を変えず、消さない | ― |
 | `raspi5nas/` | 個人用ツール RasPi5NAS の説明とプライバシーポリシー（Google OAuth の同意画面に登録するページ） | 出さない（`noindex`） |
 
 ## アプリを足すとき
