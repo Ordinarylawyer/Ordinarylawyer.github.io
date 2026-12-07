@@ -27,3 +27,4 @@ https://ordinarylawyer.github.io/ のソースです。トップページは、�
 
 - `robots.txt` で `/raspi5nas/` などのクロールを止めないこと。止めると Google がページの `noindex` を読めず、URL だけが検索結果に出ることがある。
 - このサイトの `robots.txt` は、同じホストにある各アプリ（`/calc64/` など）にも効く。
+- 閲覧数の把握のため、トップの `index.html` だけに Cloudflare Web Analytics のビーコン（`</body>` の直前）を入れている。`raspi5nas/` と各アプリには入れていない。
