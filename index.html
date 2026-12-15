@@ -2,6 +2,8 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
+<!-- CSP: 読み込むのはこのサイトのファイルと Cloudflare Web Analytics（static.cloudflareinsights.com のスクリプトと、cloudflareinsights.com への送信）だけにする -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://cloudflareinsights.com; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="gKxsg4UmccgTDGG0j7_QEKlp0Yvo-WD5BYHb2KX0DCo" />
 <title>民事実務の Web アプリ</title>
@@ -29,28 +31,7 @@
   "url": "https://ordinarylawyer.github.io/"
 }
 </script>
-<style>
-  :root { --bg:#fbfaf8; --fg:#1c1a17; --muted:#6b6560; --rule:#e2ddd6; --link:#8a5a2b; --card:#ffffff; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#171614; --fg:#eae6e0; --muted:#9a938c; --rule:#33302c; --link:#d3a273; --card:#1f1d1b; } }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--fg); font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; line-height:1.85; font-size:16px; }
-  main { max-width:48rem; margin:0 auto; padding:4rem 1.5rem 6rem; }
-  h1 { font-size:1.6rem; letter-spacing:.02em; margin:0 0 .4rem; }
-  .lede { color:var(--muted); margin:0 0 2.5rem; }
-  h2 { font-size:1rem; letter-spacing:.08em; color:var(--muted); font-weight:600; margin:2.75rem 0 1rem; padding-bottom:.5rem; border-bottom:1px solid var(--rule); }
-  a { color:var(--link); }
-  ul.apps { list-style:none; margin:0; padding:0; display:grid; gap:1rem; }
-  .app { display:grid; grid-template-columns:72px 1fr; gap:1rem; align-items:start; padding:1rem 1.1rem; background:var(--card); border:1px solid var(--rule); border-radius:12px; }
-  .app img { width:72px; height:72px; border-radius:16px; }
-  .app h3 { margin:0 0 .25rem; font-size:1.05rem; line-height:1.5; }
-  .app h3 a { text-decoration:none; }
-  .app h3 a:hover { text-decoration:underline; }
-  .app p { margin:0 0 .35rem; font-size:.95rem; }
-  .app .src { font-size:.85rem; color:var(--muted); }
-  .app .src a { color:var(--muted); }
-  footer { margin-top:4rem; padding-top:1.25rem; border-top:1px solid var(--rule); color:var(--muted); font-size:.875rem; }
-  footer p { margin:0 0 .4rem; }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
